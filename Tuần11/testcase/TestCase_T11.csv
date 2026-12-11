@@ -1,0 +1,28 @@
+﻿ID,Tuần nguồn,File nguồn,File POM test,Tên test,Thao tác,Kết quả mong đợi,Lần 1,Lần 2,Lần 3
+T11-TC01,T6,test_keo_tha_xoa.py,tests/test_login.py,test_01_login,Đăng nhập standard_user,PRODUCTS hiển thị,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC02,T6,test_keo_tha_xoa.py,tests/test_cart.py,test_02_add_to_cart,Thêm 2 sản phẩm,Badge = 2,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC03,T6,test_keo_tha_xoa.py,tests/test_cart.py,test_03_drag_and_drop_to_cart,Thêm 2 rồi kéo-thả 1,Badge = 3,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC04,T6,test_keo_tha_xoa.py,tests/test_cart.py,test_04_edit_and_remove_from_cart,Tạo giỏ 3; xóa 1 rồi xóa hết,Badge 2 rồi 0,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC05,T6,test_keo_tha_xoa.py,tests/test_cart.py,test_05_verify_exception_when_cart_empty,"Mở giỏ trống, tìm REMOVE",NoSuchElementException,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC06,T7,test_reset_app_state.py,tests/test_reset_app.py,test_reset_app_state_clears_cart,Thêm 2 rồi reset,Badge biến mất,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC07,T7,test_reset_app_state.py,tests/test_reset_app.py,test_app_lifecycle_terminate_and_activate,"Terminate, activate, login nếu cần",Menu hiển thị,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC08,T7,test_reset_app_state.py,tests/test_reset_app.py,test_no_reset_capability_behavior,Login session đầu; session mới noReset=True,Giữ login,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC09,T7,test_reset_app_state.py,tests/test_reset_app.py,test_cart_persistence_after_restart,Thêm 2; terminate/activate; mở giỏ,Giỏ trống theo kỳ vọng cũ,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC10,T8,test_logout.py,tests/test_logout.py,test_logout_success,"Login, Menu → Logout",Login hiển thị,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC11,T8,test_exceptions.py,tests/test_logout.py,test_no_such_element_exception,Tìm phần tử giả,NoSuchElementException,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC12,T8,test_exceptions.py,tests/test_logout.py,test_timeout_exception,Chờ phần tử giả 5 giây,TimeoutException,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC13,T8,test_exceptions.py,tests/test_logout.py,test_stale_element_exception,Mô phỏng ngoại lệ stale,StaleElementReferenceException,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC14,T8,test_exceptions.py,tests/test_logout.py,test_menu_not_found,Tìm menu giả,NoSuchElementException; demo FAIL riêng,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC15,T9,test_login_problem_user.py,tests/test_quick_login.py,test_tc01_login_problem_user,Login problem_user,PRODUCTS hiển thị,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC16,T9,test_login_problem_user.py,tests/test_quick_login.py,test_tc02_check_product_information,"Đọc tên, giá, thuộc tính text",Tên/giá không rỗng; thuộc tính tồn tại,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC17,T9,test_login_problem_user.py,tests/test_quick_login.py,test_tc03_scroll_products,Cuộn danh sách,Còn cuộn tiếp; có tên sản phẩm,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC18,T9,test_login_problem_user.py,tests/test_quick_login.py,test_tc04_check_product_images,Tìm ImageView,Có ImageView hiển thị,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC19,T9,test_login_problem_user.py,tests/test_quick_login.py,test_tc05_take_screenshots,Chụp màn hình và phần tử,Hai file PNG được lưu,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC20,T10,test_app_lifecycle.py,tests/test_app_lifecycle.py,test_tc01_initial_app_state,"Login, kiểm tra state",Foreground 4; PRODUCTS,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC21,T10,test_app_lifecycle.py,tests/test_app_lifecycle.py,test_tc02_background_app,Đưa app xuống nền,Background 3,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC22,T10,test_app_lifecycle.py,tests/test_app_lifecycle.py,test_tc03_activate_app,Background rồi activate,Foreground 4; PRODUCTS,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC23,T10,test_app_lifecycle.py,tests/test_app_lifecycle.py,test_tc04_compare_activity,So sánh activity trước/sau,Activity giống nhau,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC24,T10,test_app_lifecycle.py,tests/test_app_lifecycle.py,test_tc05_preserve_login_session,Background rồi activate,Không cần login lại,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC25,T10,test_app_lifecycle.py,tests/test_app_lifecycle.py,test_tc06_open_notifications,Mở thông báo,SystemUI hiển thị,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC26,T10,test_app_lifecycle.py,tests/test_app_lifecycle.py,test_tc07_close_notifications,Mở thông báo rồi Back,Thông báo đóng; foreground; PRODUCTS,Chưa chạy,Chưa chạy,Chưa chạy
+T11-TC27,T10,test_app_lifecycle.py,tests/test_app_lifecycle.py,test_tc08_interact_after_notifications,Đóng thông báo rồi chọn sản phẩm,Màn hình chi tiết hiển thị,Chưa chạy,Chưa chạy,Chưa chạy
